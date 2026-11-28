@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Product page
+- Keep the single sales page at the index route and isolate interactive product photography in its gallery component, so presentation remains independent of checkout configuration.
+- Keep confirmed offer values and the pending checkout destination in the shared product module, so prices and purchase availability can be tested without rendering the page.
