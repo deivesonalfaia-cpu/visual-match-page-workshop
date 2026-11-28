@@ -32,3 +32,5 @@ use the editor.
 ## Product page
 - Keep the single sales page at the index route and isolate interactive product photography in its gallery component, so presentation remains independent of checkout configuration.
 - Keep confirmed offer values and the pending checkout destination in the shared product module, so prices and purchase availability can be tested without rendering the page.
+- Render every purchase action through the shared purchase button and validate its configured destination before enabling it, so all offers use one checkout and missing configuration cannot create a fake purchase flow.
+- Keep FAQs and the footer in focused components; leave unconfirmed legal destinations disabled rather than fabricating policy documents.

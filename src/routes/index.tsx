@@ -1,7 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { ArrowUpRight, Check, MoveUpRight } from "lucide-react";
+import { Check, MoveUpRight } from "lucide-react";
 import { ProductGallery } from "@/components/product-gallery";
-import { Button } from "@/components/ui/button";
+import { PurchaseButton } from "@/components/purchase-button";
+import { ProductFaq } from "@/components/product-faq";
+import { ProductFooter } from "@/components/product-footer";
 import { formatPrice, movexProduct } from "@/lib/movex-product";
 import product from "@/assets/movex-produto.jpg.asset.json";
 import pair from "@/assets/movex-par.jpg.asset.json";
@@ -19,12 +21,9 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-function PurchaseButton() {
-  return <Button className="purchase-button" disabled title="Checkout aguardando configuração na parte 3" aria-label="QUERO MINHA MOVEX PRO — checkout ainda não disponível">QUERO MINHA MOVEX PRO <ArrowUpRight /></Button>;
-}
-
 function Index() {
   return (
+    <>
     <main>
       <section className="hero-section" aria-labelledby="hero-title">
         <div className="page-width hero-grid">
@@ -80,6 +79,35 @@ function Index() {
           <figure className="editorial-image pair-image"><img src={pair.url} alt="Foto real das duas unidades MOVEX PRO lado a lado, formando um par" loading="lazy" /></figure>
         </div>
       </section>
+
+      <section className="content-section final-offer-section" aria-labelledby="final-offer-title">
+        <div className="page-width editorial-grid">
+          <div className="section-copy">
+            <span className="section-index" aria-hidden="true">06 / MOVEX PRO</span>
+            <h2 id="final-offer-title">Seu ritmo merece mais suporte.</h2>
+            <p>Leve o par de joelheiras MOVEX PRO e conheça uma opção de suporte ajustável para acompanhar suas atividades.</p>
+            <div className="final-offer-facts"><strong>MOVEX PRO.</strong><span>1 par — 2 unidades.</span><span>{movexProduct.size}.</span><span>{movexProduct.color}.</span></div>
+          </div>
+          <figure className="editorial-image pair-image"><img src={pair.url} alt="Par real MOVEX PRO com as duas unidades lado a lado" loading="lazy" /></figure>
+          <div className="final-offer-purchase"><div className="price">{formatPrice(movexProduct.priceInCents)}</div><PurchaseButton /></div>
+        </div>
+      </section>
+
+      <ProductFaq />
+
+      <section className="content-section closing-section" aria-labelledby="closing-title">
+        <div className="page-width editorial-grid">
+          <div className="section-copy">
+            <span className="section-index" aria-hidden="true">08 / MOVEX PRO</span>
+            <h2 id="closing-title">Não deixe para conhecer depois.</h2>
+            <p>Conheça a MOVEX PRO e confira os detalhes do par de joelheiras com compressão ajustável.</p>
+          </div>
+          <figure className="editorial-image pair-image"><img src={pair.url} alt="Foto real do par de joelheiras esportivas MOVEX PRO" loading="lazy" /></figure>
+          <div className="final-offer-purchase"><div className="price">{formatPrice(movexProduct.priceInCents)}</div><PurchaseButton /></div>
+        </div>
+      </section>
     </main>
+    <ProductFooter />
+    </>
   );
 }
