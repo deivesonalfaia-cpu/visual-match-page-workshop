@@ -6,9 +6,9 @@
 - [x] Conferir oferta, navegação da galeria e apresentação no celular e computador.
 
 ## Parte 3 — finalização
-- [ ] Acrescentar oferta final, perguntas frequentes, fechamento e rodapé sem mudar os seis blocos aprovados.
-- [ ] Manter avaliações ausentes e todos os botões ligados à mesma configuração de checkout.
-- [ ] Verificar perguntas expansíveis, fotos, acessibilidade e telas de celular/computador.
+- [x] Acrescentar oferta final, perguntas frequentes, fechamento e rodapé sem mudar os seis blocos aprovados.
+- [x] Manter avaliações ausentes e todos os botões ligados à mesma configuração de checkout.
+- [x] Verificar perguntas expansíveis, fotos, acessibilidade e telas de celular/computador.
 - [ ] Configurar e testar checkout real — aguarda URL e autorização para teste real.
 - [ ] Completar identificação da loja e atendimento — aguarda dados do responsável.
 - [ ] Completar condições de entrega e pagamentos — aguarda configuração confirmada do checkout.
