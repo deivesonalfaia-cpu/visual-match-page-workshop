@@ -9,7 +9,7 @@
 - [x] Acrescentar oferta final, perguntas frequentes, fechamento e rodapé sem mudar os seis blocos aprovados.
 - [x] Manter avaliações ausentes e todos os botões ligados à mesma configuração de checkout.
 - [x] Verificar perguntas expansíveis, fotos, acessibilidade e telas de celular/computador.
-- [ ] Configurar e testar checkout real — aguarda URL e autorização para teste real.
+- [ ] Testar checkout real — URL configurada em https://pay.kaiross.com.br/MZI8indvfG7i; aguarda autorização para teste real.
 - [ ] Completar identificação da loja e atendimento — aguarda dados do responsável.
 - [ ] Completar condições de entrega e pagamentos — aguarda configuração confirmada do checkout.
 - [ ] Disponibilizar privacidade, troca/devolução, garantia e termos — aguarda textos oficiais.

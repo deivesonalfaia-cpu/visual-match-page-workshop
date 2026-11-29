@@ -4,7 +4,7 @@ export const movexProduct = {
   size: "Tamanho único",
   color: "Preto e verde",
   priceInCents: 8990,
-  checkoutUrl: null as string | null,
+  checkoutUrl: "https://pay.kaiross.com.br/MZI8indvfG7i",
 };
 
 export function formatPrice(priceInCents: number) {
