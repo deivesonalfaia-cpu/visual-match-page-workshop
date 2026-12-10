@@ -1,34 +1,48 @@
 import { describe, expect, it } from "vitest";
 import {
-  metaPixelHeadScripts,
+  getInitiateCheckoutParameters,
+  getViewContentParameters,
+  isValidMetaPixelId,
+  metaEvents,
+  metaPixelContentId,
   metaPixelId,
-  metaPixelNoScriptHtml,
-  metaPixelSnippet,
 } from "@/lib/analytics";
 
-describe("pixel da Meta", () => {
-  it("inicializa o pixel com o ID confirmado", () => {
-    const snippet = metaPixelSnippet(metaPixelId);
-    expect(snippet).toContain("fbq('init', '1164528089513763')");
-    expect(snippet).toContain("fbq('track', 'PageView')");
-    expect(snippet).toContain("https://connect.facebook.net/en_US/fbevents.js");
+describe("métricas do pixel da Meta", () => {
+  it("usa o ID confirmado e os eventos cabíveis na página", () => {
+    expect(metaPixelId).toBe("1164528089513763");
+    expect(metaEvents).toEqual({
+      pageView: "PageView",
+      viewContent: "ViewContent",
+      initiateCheckout: "InitiateCheckout",
+    });
   });
 
-  it("registra a visita também sem JavaScript", () => {
-    expect(metaPixelNoScriptHtml()).toContain(
-      "https://www.facebook.com/tr?id=1164528089513763&ev=PageView&noscript=1",
-    );
+  it("mede o produto com o preço aprovado de R$ 89,90", () => {
+    expect(getViewContentParameters()).toEqual({
+      content_name: "Joelheira Esportiva de Compressão Ajustável MOVEX PRO",
+      content_category: "Joelheiras esportivas",
+      content_ids: [metaPixelContentId],
+      content_type: "product",
+      value: 89.9,
+      currency: "BRL",
+    });
   });
 
-  it("injeta um único script de cabeçalho com o ID real", () => {
-    const scripts = metaPixelHeadScripts();
-    expect(scripts).toHaveLength(1);
-    expect(scripts[0]?.children).toContain("1164528089513763");
+  it("mede o início do checkout como um par, sem contar pagamento", () => {
+    expect(metaEvents.initiateCheckout).toBe("InitiateCheckout");
+    expect(metaEvents.initiateCheckout).not.toBe("Purchase");
+    expect(getInitiateCheckoutParameters()).toMatchObject({
+      content_ids: [metaPixelContentId],
+      value: 89.9,
+      currency: "BRL",
+      num_items: 1,
+    });
   });
 
-  it("não injeta nada sem um ID numérico válido", () => {
-    expect(metaPixelHeadScripts("")).toEqual([]);
-    expect(metaPixelHeadScripts("abc123")).toEqual([]);
-    expect(metaPixelNoScriptHtml("abc123")).toBe("");
+  it("rejeita IDs de pixel não numéricos", () => {
+    expect(isValidMetaPixelId(metaPixelId)).toBe(true);
+    expect(isValidMetaPixelId("")).toBe(false);
+    expect(isValidMetaPixelId("abc123")).toBe(false);
   });
 });
