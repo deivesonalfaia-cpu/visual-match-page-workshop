@@ -12,6 +12,7 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import { metaPixelHeadScripts, metaPixelNoScriptHtml } from "../lib/analytics";
 
 function NotFoundComponent() {
   return (
@@ -88,6 +89,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
+    scripts: metaPixelHeadScripts(),
     links: [
       {
         rel: "stylesheet",
@@ -112,6 +114,7 @@ function RootShell({ children }: { children: ReactNode }) {
       <body>
         {children}
         <Scripts />
+        <noscript dangerouslySetInnerHTML={{ __html: metaPixelNoScriptHtml() }} />
       </body>
     </html>
   );

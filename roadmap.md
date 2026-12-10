@@ -5,6 +5,11 @@
 - [x] Preparar a galeria e manter a compra indisponível até a parte 3.
 - [x] Conferir oferta, navegação da galeria e apresentação no celular e computador.
 
+## Pixel da Meta
+- [x] Instalar o pixel da Meta (ID 1164528089513763) em todas as páginas.
+- [ ] Conferir a visita registrada no Gerenciador de Eventos da Meta — aguarda acesso do responsável.
+- [ ] Decidir se o clique em comprar dispara o evento de início de checkout — aguarda confirmação.
+
 ## Parte 3 — finalização
 - [x] Acrescentar oferta final, perguntas frequentes, fechamento e rodapé sem mudar os seis blocos aprovados.
 - [x] Manter avaliações ausentes e todos os botões ligados à mesma configuração de checkout.
