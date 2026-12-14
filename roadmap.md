@@ -8,14 +8,22 @@
 ## Pixel da Meta
 - [x] Instalar o pixel da Meta (ID 1164528089513763) em todas as páginas.
 - [ ] Conferir a visita registrada no Gerenciador de Eventos da Meta — aguarda acesso do responsável.
-- [ ] Decidir se o clique em comprar dispara o evento de início de checkout — aguarda confirmação.
+- [x] Disparar início de checkout no clique em comprar, sem contar o clique como compra.
 
 ## Parte 3 — finalização
 - [x] Acrescentar oferta final, perguntas frequentes, fechamento e rodapé sem mudar os seis blocos aprovados.
 - [x] Manter avaliações ausentes e todos os botões ligados à mesma configuração de checkout.
 - [x] Verificar perguntas expansíveis, fotos, acessibilidade e telas de celular/computador.
 - [ ] Testar checkout real — URL configurada em https://pay.kaiross.com.br/MZI8indvfG7i; aguarda autorização para teste real.
-- [ ] Completar identificação da loja e atendimento — aguarda dados do responsável.
-- [ ] Completar condições de entrega e pagamentos — aguarda configuração confirmada do checkout.
+- [x] Identificar a loja como MOVEX PRO e configurar atendimento pelo WhatsApp.
+- [x] Informar Pix, cartão em até 12x e cálculo de frete e prazo pelo CEP no checkout.
 - [ ] Disponibilizar privacidade, troca/devolução, garantia e termos — aguarda textos oficiais.
 - [ ] Completar medidas/faixa de ajuste e instruções de uso/conservação — aguarda fornecedor.
+
+## Correções de conversão — dezembro de 2026
+- [x] Reorganizar a primeira tela e acrescentar compra fixa no celular.
+- [x] Atualizar textos para o dia a dia, fatos do produto, compra protegida e FAQ.
+- [x] Remover textos de rascunho visíveis e preservar pixel, fotos, preço e checkout.
+- [x] Conferir em 390px: oferta, botão fixo, checkout, FAQ, imagens e rodapé.
+- [x] Usar MOVEX PRO como nome da loja e configurar o WhatsApp (93) 99112-5723.
+- [ ] Completar e-mail de atendimento — aguarda resposta do responsável.

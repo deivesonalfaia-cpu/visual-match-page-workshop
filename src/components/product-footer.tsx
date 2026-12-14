@@ -1,4 +1,4 @@
-import { Button } from "@/components/ui/button";
+import { movexProduct, movexStore } from "@/lib/movex-product";
 
 export function ProductFooter() {
   return (
@@ -6,13 +6,13 @@ export function ProductFooter() {
       <div className="page-width footer-grid">
         <div className="footer-identity">
           <div className="wordmark">MOVEX<span>PRO</span></div>
-          <p>Loja ou responsável: a confirmar.</p>
-          <p>Atendimento: a confirmar.</p>
+          <p>Par de joelheiras de compressão ajustável, com 2 unidades.</p>
+          <a className="footer-contact" href={movexStore.whatsappUrl} target="_blank" rel="noreferrer" aria-label={`Falar com a ${movexStore.name} pelo WhatsApp ${movexStore.whatsappDisplay}`}>WhatsApp: {movexStore.whatsappDisplay}</a>
+          <p>© 2026 {movexStore.name}</p>
         </div>
-        <div className="footer-policies" aria-label="Informações legais">
-          {["Política de privacidade", "Política de troca e devolução", "Termos de uso"].map((label) => (
-            <Button key={label} variant="link" disabled className="footer-policy" title="Aguardando o texto oficial da loja" aria-label={`${label} — aguardando confirmação`}>{label}<span>A confirmar</span></Button>
-          ))}
+        <div className="footer-policies" aria-label="Condições da oferta">
+          <p><strong>Troca e devolução</strong>Devolução em até {movexProduct.returnWindowDays} dias após o recebimento, conforme a política da loja.</p>
+          <p><strong>Entrega</strong>{movexProduct.deliveryInfo}.</p>
         </div>
       </div>
     </footer>

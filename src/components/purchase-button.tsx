@@ -1,14 +1,20 @@
 import { ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { movexProduct, resolveCheckoutUrl } from "@/lib/movex-product";
+import { formatPrice, movexProduct, resolveCheckoutUrl } from "@/lib/movex-product";
 import { getInitiateCheckoutParameters, metaEvents } from "@/lib/analytics";
 import { trackMetaEvent } from "@/lib/meta-pixel";
 
-export function PurchaseButton() {
+type PurchaseButtonProps = {
+  compact?: boolean;
+};
+
+export function PurchaseButton({ compact = false }: PurchaseButtonProps) {
   const checkoutUrl = resolveCheckoutUrl(movexProduct.checkoutUrl);
+  const label = compact ? `Quero meu par — ${formatPrice(movexProduct.priceInCents)}` : "QUERO MINHA MOVEX PRO";
+  const className = compact ? "purchase-button mobile-purchase-button" : "purchase-button";
   if (checkoutUrl) {
     return (
-      <Button asChild className="purchase-button">
+      <Button asChild className={className}>
         <a
           href={checkoutUrl}
           onClick={() => {
@@ -19,10 +25,10 @@ export function PurchaseButton() {
             );
           }}
         >
-          QUERO MINHA MOVEX PRO <ArrowUpRight aria-hidden="true" />
+          {label} <ArrowUpRight aria-hidden="true" />
         </a>
       </Button>
     );
   }
-  return <Button className="purchase-button" disabled title="Aguardando a URL real do checkout" aria-label="QUERO MINHA MOVEX PRO — checkout ainda não disponível">QUERO MINHA MOVEX PRO <ArrowUpRight aria-hidden="true" /></Button>;
+  return <Button className={className} disabled title="Aguardando a URL real do checkout" aria-label={`${label} — checkout ainda não disponível`}>{label} <ArrowUpRight aria-hidden="true" /></Button>;
 }
