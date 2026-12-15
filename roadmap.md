@@ -1,8 +1,8 @@
 # MOVEX PRO — parte 2
 
 ## Vídeo de demonstração
-- [x] Colocar o vídeo enviado em destaque na galeria, inspirado na apresentação vertical da referência, preservando fotos, oferta e checkout.
-- [x] Conferir reprodução e navegação entre vídeo e fotos no celular e computador.
+- [x] Manter somente o vídeo principal com autoplay, muted, loop e playsinline, sem controles ou galeria, preservando as demais seções.
+- [x] Conferir início automático sem clique, ausência de áudio/controles e repetição no celular e computador.
 
 - [x] Construir somente os seis blocos com a copy fornecida.
 - [x] Incorporar as três fotos reais sem alterar o produto.
