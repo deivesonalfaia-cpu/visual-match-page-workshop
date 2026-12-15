@@ -127,7 +127,6 @@ function Index() {
         </div>
       </section>
     </main>
-    <div className="mobile-purchase-bar"><PurchaseButton compact /></div>
     <ProductFooter />
     </>
   );
