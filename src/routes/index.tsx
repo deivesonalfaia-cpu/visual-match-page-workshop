@@ -35,8 +35,6 @@ function Index() {
       <section className="hero-section" aria-labelledby="hero-title">
         <div className="page-width hero-grid">
           <div className="hero-intro">
-            <div className="wordmark">MOVEX<span>PRO</span><MoveUpRight aria-hidden="true" /></div>
-            <p className="product-name">{movexProduct.name}</p>
             <h1 id="hero-title">Mais firmeza para o seu joelho. <span>Todos os dias.</span></h1>
             <p className="hero-subtitle">Compressão ajustável para caminhar, subir escadas, ficar em pé no trabalho e treinar com mais suporte.</p>
           </div>
@@ -44,6 +42,7 @@ function Index() {
           <div className="hero-offer">
             <div className="product-facts"><span>1 par (2 unidades).</span><span>{movexProduct.size}.</span><span>{movexProduct.color}.</span></div>
             <div className="price">{formatPrice(movexProduct.priceInCents)}<span className="price-suffix"> pelo par (2 unidades)</span></div>
+            <p className="scarcity-note">Garanta o seu enquanto esta condição de compra estiver disponível.</p>
             <PurchaseButton />
             <ul className="trust-strip" aria-label="Condições de compra">
               {trustItems.map(({ icon: Icon, text }) => <li key={text}><Icon aria-hidden="true" /><span>{text}</span></li>)}
