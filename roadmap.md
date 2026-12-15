@@ -1,5 +1,9 @@
 # MOVEX PRO — parte 2
 
+## Vídeo de demonstração
+- [x] Colocar o vídeo enviado em destaque na galeria, inspirado na apresentação vertical da referência, preservando fotos, oferta e checkout.
+- [x] Conferir reprodução e navegação entre vídeo e fotos no celular e computador.
+
 - [x] Construir somente os seis blocos com a copy fornecida.
 - [x] Incorporar as três fotos reais sem alterar o produto.
 - [x] Preparar a galeria e manter a compra indisponível até a parte 3.
