@@ -3,6 +3,7 @@
 ## Vídeo de demonstração
 - [x] Manter somente o vídeo principal com autoplay, muted, loop e playsinline, sem controles ou galeria, preservando as demais seções.
 - [x] Conferir início automático sem clique, ausência de áudio/controles e repetição no celular e computador.
+- [x] Manter o vídeo nas proporções reais do arquivo (478x850) no computador e no celular, sem cortes nem barras vazias.
 
 - [x] Construir somente os seis blocos com a copy fornecida.
 - [x] Incorporar as três fotos reais sem alterar o produto.
