@@ -169,7 +169,7 @@
 }
 
 .page-width { width: min(1160px, calc(100% - 96px)); margin-inline: auto; }
-.hero-section { padding: 55px 0 56px; }
+.hero-section { padding: 28px 0 56px; }
 .hero-grid { display: grid; grid-template-columns: 1.08fr 1fr; column-gap: 76px; }
 .hero-intro { grid-column: 2; grid-row: 1; padding-top: 5px; }
 .hero-intro .product-name { margin: 24px 0 0; }
@@ -258,7 +258,7 @@ h1 span { display: block; color: var(--primary); }
 .footer-policies p { color: var(--muted-foreground); font-size: 11px; line-height: 1.8; }
 .footer-policies strong { display: block; margin-bottom: 5px; color: var(--foreground); font-size: 12px; }
 .footer-contact { display: inline-block; margin-top: 8px; color: var(--foreground); font-size: 12px; font-weight: 700; text-decoration: underline; text-decoration-color: var(--primary); text-underline-offset: 4px; }
-@media (min-width: 1400px) { .hero-section { padding-top: 65px; padding-bottom: 65px; } }
+@media (min-width: 1400px) { .hero-section { padding-top: 34px; padding-bottom: 65px; } }
 @media (max-width: 1023px) {
   .page-width { width: calc(100% - 64px); }
   .hero-grid { gap: 34px; }
