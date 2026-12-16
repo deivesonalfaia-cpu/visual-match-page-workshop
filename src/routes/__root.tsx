@@ -126,7 +126,7 @@ function RootComponent() {
       <MetaPixel />
       <div className="offer-marquee" role="region" aria-label="Oferta especial">
         <div className="offer-marquee__track">
-          <span>OFERTA ESPECIAL</span><span>•</span><span>PAR COM 2 JOELHEIRAS POR R$ 89,90</span><span>•</span><span>APROVEITE AS CONDIÇÕES DISPONÍVEIS NO CHECKOUT</span><span>•</span><span>GARANTA SEU PAR</span><span>•</span>
+          <span>OFERTA ESPECIAL</span><span>•</span><span>2 JOELHEIRAS — R$ 89,90 O PAR</span><span>•</span><span>FRETE E PRAZO PELO SEU CEP</span><span>•</span><span>UMA PARA CADA JOELHO</span><span>•</span>
           <span aria-hidden="true">OFERTA ESPECIAL</span><span aria-hidden="true">•</span><span aria-hidden="true">PAR COM 2 JOELHEIRAS POR R$ 89,90</span><span aria-hidden="true">•</span><span aria-hidden="true">APROVEITE AS CONDIÇÕES DISPONÍVEIS NO CHECKOUT</span><span aria-hidden="true">•</span><span aria-hidden="true">GARANTA SEU PAR</span><span aria-hidden="true">•</span>
         </div>
       </div>
