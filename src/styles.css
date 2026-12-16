@@ -347,9 +347,9 @@ h1 span { display: block; }
   width: max-content;
   align-items: center;
   gap: 1.35rem;
-  padding: .72rem 0;
+  padding: .9rem 0;
   animation: offer-marquee-scroll 32s linear infinite;
-  font-size: .7rem;
+  font-size: .78rem;
   font-weight: 800;
   letter-spacing: .12em;
 }
