@@ -14,7 +14,7 @@ export const movexProduct = {
   pixImmediateApproval: true,
   cardInstallments: 12,
   returnWindowDays: 7,
-  deliveryInfo: "Frete e prazo calculados pelo CEP no checkout",
+  deliveryInfo: "Frete grátis para todo o Brasil",
   checkoutUrl: "https://pay.kaiross.com.br/MZI8indvfG7i",
 };
 
