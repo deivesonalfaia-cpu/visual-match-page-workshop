@@ -319,11 +319,16 @@ h1 span { display: block; }
 
 
 .scarcity-note {
-  margin: -8px 0 18px;
-  color: var(--primary);
-  font-size: 13px;
-  font-weight: 800;
-  line-height: 1.5;
+  margin: -4px 0 20px;
+  padding: 14px 16px;
+  color: oklch(0.24 0.07 143);
+  background: oklch(0.94 0.09 140);
+  border: 1px solid oklch(0.78 0.18 140);
+  border-left: 5px solid oklch(0.55 0.18 143);
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 900;
+  line-height: 1.55;
 }
 
 /* Remove completamente o selo de branding do Lovable em todas as páginas. */
