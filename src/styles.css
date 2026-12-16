@@ -323,3 +323,10 @@ h1 span { display: block; }
   font-weight: 800;
   line-height: 1.5;
 }
+
+/* Remove completamente o selo de branding do Lovable em todas as páginas. */
+#lovable-badge {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
