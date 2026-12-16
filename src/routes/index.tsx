@@ -38,13 +38,13 @@ function Index() {
         <div className="page-width hero-grid">
           <div className="hero-intro">
             <h1 id="hero-title">Mais suporte para os dois joelhos. <span>Em um único par.</span></h1>
+            <p className="scarcity-note">⚠️ ATENÇÃO: Essa condição promocional pode sair do ar a qualquer momento devido à alta demanda.</p>
             <p className="hero-subtitle">Você recebe duas joelheiras com compressão ajustável — uma para cada joelho. Regule as tiras com velcro ao seu conforto.</p>
           </div>
           <ProductGallery />
           <div className="hero-offer">
             <div className="product-facts"><span>2 unidades — uma para cada joelho.</span><span>{movexProduct.size}.</span><span>{movexProduct.color}.</span></div>
             <div className="price">{formatPrice(movexProduct.priceInCents)}<span className="price-suffix"> pelo par (2 unidades)</span></div>
-            <p className="scarcity-note">Aproveite antes que a oferta termine! Leve o par de joelheiras por R$ 89,90 com frete grátis para todo o Brasil.</p>
             <PurchaseButton />
             <ul className="trust-strip" aria-label="Condições de compra">
               {trustItems.map(({ icon: Icon, text }) => <li key={text}><Icon aria-hidden="true" /><span>{text}</span></li>)}
