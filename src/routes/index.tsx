@@ -44,7 +44,7 @@ function Index() {
           <div className="hero-offer">
             <div className="product-facts"><span>2 unidades — uma para cada joelho.</span><span>{movexProduct.size}.</span><span>{movexProduct.color}.</span></div>
             <div className="price">{formatPrice(movexProduct.priceInCents)}<span className="price-suffix"> pelo par (2 unidades)</span></div>
-            <p className="scarcity-note">O valor de R$ 89,90 já inclui as duas joelheiras. Frete e prazo são calculados pelo seu CEP no checkout.</p>
+            <p className="scarcity-note">O valor de R$ 89,90 já inclui as duas joelheiras. Frete grátis para todo o Brasil.</p>
             <PurchaseButton />
             <ul className="trust-strip" aria-label="Condições de compra">
               {trustItems.map(({ icon: Icon, text }) => <li key={text}><Icon aria-hidden="true" /><span>{text}</span></li>)}
@@ -97,7 +97,7 @@ function Index() {
           <ul className="protected-list">
             <li><Zap aria-hidden="true" /><div><strong>Pix ou cartão</strong><p>Pix com aprovação imediata ou cartão de crédito em até {movexProduct.cardInstallments}x, com juros e condições no checkout.</p></div></li>
             <li><ShieldCheck aria-hidden="true" /><div><strong>Devolução em até {movexProduct.returnWindowDays} dias</strong><p>O prazo começa após o recebimento e segue a política de troca e devolução da loja.</p></div></li>
-            <li><Truck aria-hidden="true" /><div><strong>Entrega pelo seu CEP</strong><p>{movexProduct.deliveryInfo}.</p></div></li>
+            <li><Truck aria-hidden="true" /><div><strong>Frete grátis para todo o Brasil</strong><p>O frete é gratuito para entregas em todo o território nacional.</p></div></li>
           </ul>
         </div>
       </section>
