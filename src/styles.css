@@ -332,3 +332,35 @@ h1 span { display: block; }
   visibility: hidden !important;
   pointer-events: none !important;
 }
+
+/* Faixa superior animada de oferta, exibida em todas as páginas. */
+.offer-marquee {
+  width: 100%;
+  overflow: hidden;
+  background: #111;
+  color: #fff;
+  border-bottom: 1px solid rgba(255,255,255,.12);
+  white-space: nowrap;
+}
+.offer-marquee__track {
+  display: flex;
+  width: max-content;
+  align-items: center;
+  gap: 1.35rem;
+  padding: .72rem 0;
+  animation: offer-marquee-scroll 32s linear infinite;
+  font-size: .7rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+}
+.offer-marquee__track span:nth-child(1),
+.offer-marquee__track span:nth-child(9) {
+  color: #d7ff45;
+}
+@keyframes offer-marquee-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .offer-marquee__track { animation: none; }
+}
