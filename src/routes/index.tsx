@@ -69,7 +69,7 @@ function Index() {
 
       <section className="content-section adjustment-section" aria-labelledby="adjustment-title">
         <div className="page-width editorial-grid">
-          <div className="section-copy"><span className="section-index" aria-hidden="true">03 / AJUSTE</span><h2 id="adjustment-title">Ajuste a compressão ao seu conforto.</h2><p>Posicione a joelheira, envolva as duas tiras e prenda o velcro. Regule o encaixe aos poucos, buscando firmeza sem apertar em excesso.</p><p className="medical-note">A MOVEX PRO não substitui avaliação ou orientação médica. Em caso de desconforto persistente, procure um profissional de saúde.</p></div>
+          <div className="section-copy"><span className="section-index" aria-hidden="true">03 / AJUSTE</span><h2 id="adjustment-title">Ajuste a compressão ao seu conforto.</h2><p>Posicione a joelheira, envolva as duas tiras e prenda o velcro. Regule o encaixe aos poucos, buscando firmeza sem apertar em excesso.</p></div>
           <figure className="editorial-image"><img src={adjustmentDetails.url} alt="Detalhe do ajuste da tira e do fechamento em velcro da joelheira MOVEX PRO" width={420} height={420} loading="lazy" /></figure>
         </div>
       </section>
