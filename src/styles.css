@@ -191,7 +191,7 @@ h1 span { display: block; }
 .trust-strip { list-style: none; padding: 0; margin: 18px 0 0; display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--border); }
 .trust-strip li { display: flex; align-items: flex-start; gap: 8px; padding: 13px 10px 0 0; color: var(--muted-foreground); font-size: 11px; line-height: 1.55; }
 .trust-strip svg { width: 16px; height: 16px; flex: 0 0 auto; color: var(--primary); }
-.purchase-button { width: 100%; min-height: 56px; border-radius: 4px; font-size: 14px; font-weight: 800; justify-content: space-between; padding: 16px 22px; box-shadow: none; white-space: normal; }
+.purchase-button { width: 100%; min-height: 56px; border-radius: 28px; font-size: 14px; font-weight: 800; justify-content: space-between; padding: 16px 22px; box-shadow: none; white-space: normal; }
 .purchase-button:disabled { opacity: 1; }
 .purchase-button svg { width: 22px; height: 22px; }
 .content-section { padding: 80px 0; }
