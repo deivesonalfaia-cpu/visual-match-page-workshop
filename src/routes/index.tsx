@@ -38,8 +38,8 @@ function Index() {
         <div className="page-width hero-grid">
           <div className="hero-intro">
             <h1 id="hero-title">Mais suporte para os dois joelhos. <span>Em um único par.</span></h1>
-            <p className="scarcity-note">⚠️ ATENÇÃO: Essa condição promocional pode sair do ar a qualquer momento devido à alta demanda.</p>
             <p className="hero-subtitle">Você recebe duas joelheiras com compressão ajustável — uma para cada joelho. Regule as tiras com velcro ao seu conforto.</p>
+            <p className="scarcity-note">⚠️ ATENÇÃO: Essa condição promocional pode sair do ar a qualquer momento devido à alta demanda.</p>
           </div>
           <ProductGallery />
           <div className="hero-offer">
