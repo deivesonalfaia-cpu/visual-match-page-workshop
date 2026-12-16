@@ -272,7 +272,7 @@ h1 span { display: block; color: var(--primary); }
 @media (max-width: 767px) {
   .page-width { width: calc(100% - 40px); }
   html { scroll-padding-bottom: calc(90px + env(safe-area-inset-bottom)); }
-  .hero-section { padding: 20px 0 32px; }
+  .hero-section { padding: 8px 0 32px; }
   .hero-grid { display: flex; flex-direction: column; gap: 0; }
   .hero-intro { padding-top: 0; }
   .wordmark { font-size: 26px; }
