@@ -37,14 +37,14 @@ function Index() {
       <section className="hero-section" aria-labelledby="hero-title">
         <div className="page-width hero-grid">
           <div className="hero-intro">
-            <h1 id="hero-title">Mais firmeza para o seu joelho. <span>Todos os dias.</span></h1>
-            <p className="hero-subtitle">Compressão ajustável para caminhar, subir escadas, ficar em pé no trabalho e treinar com mais suporte.</p>
+            <h1 id="hero-title">Mais suporte para os dois joelhos. <span>Em um único par.</span></h1>
+            <p className="hero-subtitle">Você recebe duas joelheiras com compressão ajustável — uma para cada joelho. Regule as tiras com velcro ao seu conforto.</p>
           </div>
           <ProductGallery />
           <div className="hero-offer">
-            <div className="product-facts"><span>1 par (2 unidades).</span><span>{movexProduct.size}.</span><span>{movexProduct.color}.</span></div>
+            <div className="product-facts"><span>2 unidades — uma para cada joelho.</span><span>{movexProduct.size}.</span><span>{movexProduct.color}.</span></div>
             <div className="price">{formatPrice(movexProduct.priceInCents)}<span className="price-suffix"> pelo par (2 unidades)</span></div>
-            <p className="scarcity-note">Garanta o seu enquanto esta condição de compra estiver disponível.</p>
+            <p className="scarcity-note">O valor de R$ 89,90 já inclui as duas joelheiras. Frete e prazo são calculados pelo seu CEP no checkout.</p>
             <PurchaseButton />
             <ul className="trust-strip" aria-label="Condições de compra">
               {trustItems.map(({ icon: Icon, text }) => <li key={text}><Icon aria-hidden="true" /><span>{text}</span></li>)}
@@ -83,7 +83,7 @@ function Index() {
 
       <section className="content-section details-section" aria-labelledby="details-title">
         <div className="page-width editorial-grid">
-          <div className="section-copy"><span className="section-index" aria-hidden="true">05 / SEU PAR MOVEX PRO</span><h2 id="details-title">Confira o que você vai receber.</h2>
+          <div className="section-copy"><span className="section-index" aria-hidden="true">05 / SEU PAR MOVEX PRO</span><h2 id="details-title">Você não está levando apenas uma unidade. É o par completo.</h2>
             <ul className="details-list">{["2 joelheiras, uma para cada joelho.", "Tamanho único ajustável.", "Cor preta com verde.", "Duas tiras ajustáveis com velcro por joelheira."].map((detail) => <li key={detail}><Check aria-hidden="true" />{detail}</li>)}</ul>
             <p className="offer-label">Preço do par: <strong>{formatPrice(movexProduct.priceInCents)}.</strong></p>
           </div>
