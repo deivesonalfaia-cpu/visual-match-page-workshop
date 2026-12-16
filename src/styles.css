@@ -400,3 +400,7 @@ h1 span { display: block; color: var(--primary); }
   .customer-rating__stars { font-size: 21px; }
   .customer-rating p { font-size: 12px; }
 }
+
+@media (max-width: 767px) {
+  .customer-rating { display: none !important; }
+}
