@@ -44,7 +44,7 @@ function Index() {
           <div className="hero-offer">
             <div className="product-facts"><span>2 unidades — uma para cada joelho.</span><span>{movexProduct.size}.</span><span>{movexProduct.color}.</span></div>
             <div className="price">{formatPrice(movexProduct.priceInCents)}<span className="price-suffix"> pelo par (2 unidades)</span></div>
-            <p className="scarcity-note">O valor de R$ 89,90 já inclui as duas joelheiras. Frete grátis para todo o Brasil.</p>
+            <p className="scarcity-note">Aproveite antes que a oferta termine! Leve o par de joelheiras por R$ 89,90 com frete grátis para todo o Brasil.</p>
             <PurchaseButton />
             <ul className="trust-strip" aria-label="Condições de compra">
               {trustItems.map(({ icon: Icon, text }) => <li key={text}><Icon aria-hidden="true" /><span>{text}</span></li>)}
