@@ -8,6 +8,8 @@ import { formatPrice, movexProduct } from "@/lib/movex-product";
 import product from "@/assets/movex-produto.jpg.asset.json";
 import pair from "@/assets/movex-par.jpg.asset.json";
 import activity from "@/assets/movex-em-atividade.webp.asset.json";
+import supportInUse from "@/assets/movex-suporte-em-uso.png.asset.json";
+import adjustmentDetails from "@/assets/movex-detalhes-ajuste.avif.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({ meta: [
@@ -55,6 +57,7 @@ function Index() {
         <div className="page-width editorial-grid">
           <div className="section-copy"><span className="section-index" aria-hidden="true">01 / SEU DIA A DIA</span><h2 id="problem-title">Seu joelho acompanha o seu dia. Dê a ele mais suporte.</h2><p>Ao caminhar, subir escadas, ficar em pé no trabalho ou treinar, a compressão ajustável pode oferecer sensação de firmeza para acompanhar a sua rotina.</p></div>
           <figure className="editorial-image"><img src={product.url} alt="Demonstração real da preparação e do ajuste da MOVEX PRO no joelho" loading="lazy" /></figure>
+          <figure className="supplemental-product-image"><img src={supportInUse.url} alt="Imagem ilustrativa do uso de joelheiras pretas e verdes durante exercício, ao lado de uma representação do joelho" width={1254} height={1254} loading="lazy" /></figure>
         </div>
       </section>
 
@@ -69,6 +72,7 @@ function Index() {
         <div className="page-width editorial-grid">
           <div className="section-copy"><span className="section-index" aria-hidden="true">03 / AJUSTE</span><h2 id="adjustment-title">Ajuste a compressão ao seu conforto.</h2><p>Posicione a joelheira, envolva as duas tiras e prenda o velcro. Regule o encaixe aos poucos, buscando firmeza sem apertar em excesso.</p><p className="medical-note">A MOVEX PRO não substitui avaliação ou orientação médica. Em caso de desconforto persistente, procure um profissional de saúde.</p></div>
           <figure className="editorial-image"><img src={product.url} alt="Foto real demonstrando o ajuste das duas tiras com velcro da MOVEX PRO" loading="lazy" /></figure>
+          <figure className="supplemental-product-image"><img src={adjustmentDetails.url} alt="Imagem do ajuste da tira de uma joelheira preta e verde, com detalhes do tecido e do fechamento" width={420} height={420} loading="lazy" /></figure>
         </div>
       </section>
 
