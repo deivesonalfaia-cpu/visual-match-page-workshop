@@ -10,7 +10,7 @@ type PurchaseButtonProps = {
 
 export function PurchaseButton({ compact = false }: PurchaseButtonProps) {
   const checkoutUrl = resolveCheckoutUrl(movexProduct.checkoutUrl);
-  const label = compact ? `Quero meu par — ${formatPrice(movexProduct.priceInCents)}` : "QUERO MINHA MOVEX PRO";
+  const label = compact ? `QUERO MEU PAR — ${formatPrice(movexProduct.priceInCents)}` : "QUERO O PAR COM 2 UNIDADES";
   const className = compact ? "purchase-button mobile-purchase-button" : "purchase-button";
   if (checkoutUrl) {
     return (
