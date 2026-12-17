@@ -63,15 +63,19 @@ function Index() {
 
       <section className="content-section solution-section" aria-labelledby="solution-title">
         <div className="page-width editorial-grid">
-          <div className="section-copy"><h2 id="solution-title">Um par. <span>Suporte ajustável.</span></h2><p>São duas joelheiras, uma para cada joelho, com compressão ajustável e duas tiras com velcro em cada unidade para regular o encaixe.</p></div>
-          <div className="solution-images"><img className="solution-main" src={product.url} alt="Produto real MOVEX PRO com as tiras ajustáveis em destaque" loading="lazy" /><img className="solution-pair" src={pair.url} alt="As duas joelheiras MOVEX PRO, com detalhes do fechamento e das tiras" loading="lazy" /></div>
-        </div>
-      </section>
-
-      <section className="content-section adjustment-section" aria-labelledby="adjustment-title">
-        <div className="page-width editorial-grid">
-          <div className="section-copy"><h2 id="adjustment-title">Ajuste a compressão ao seu conforto.</h2><p>Posicione a joelheira, envolva as duas tiras e prenda o velcro. Regule o encaixe aos poucos, buscando firmeza sem apertar em excesso.</p></div>
-          <figure className="editorial-image"><img src={adjustmentDetails.url} alt="Detalhe do ajuste da tira e do fechamento em velcro da joelheira MOVEX PRO" width={420} height={420} loading="lazy" /></figure>
+          <div className="section-copy">
+            <h2 id="solution-title">Por que a MOVEX PRO é única?</h2>
+            <p>Ela reúne em um só produto o que faz diferença na hora de buscar suporte para os joelhos: um par completo, ajuste personalizado e praticidade para acompanhar sua rotina.</p>
+            <ul className="details-list">
+              {[
+                "Par completo: duas joelheiras para dar suporte aos dois joelhos, sem precisar comprar unidades separadas.",
+                "Ajuste do seu jeito: duas tiras com velcro em cada joelheira permitem regular a compressão ao seu conforto.",
+                "Mais liberdade na rotina: coloque, ajuste e use em caminhadas, no trabalho ou durante atividades físicas."
+              ].map((detail) => <li key={detail}><Check aria-hidden="true" />{detail}</li>)}
+            </ul>
+            <p>Uma solução prática para quem procura suporte ajustável e quer continuar se movimentando com mais confiança.</p>
+          </div>
+          <div className="solution-images"><img className="solution-main" src={product.url} alt="Detalhe real das tiras ajustáveis da MOVEX PRO" loading="lazy" /><img className="solution-pair" src={pair.url} alt="As duas joelheiras que formam o par MOVEX PRO" loading="lazy" /></div>
         </div>
       </section>
 
@@ -79,16 +83,6 @@ function Index() {
         <div className="page-width editorial-grid">
           <div className="section-copy"><h2 id="routine-title">Do trabalho à caminhada, ajuste ao seu ritmo.</h2><p>Use nas situações em que busca suporte e sensação de firmeza: ao ficar em pé, caminhar, subir escadas ou praticar atividades físicas.</p></div>
           <figure className="editorial-image routine-image"><img src={activity.url} alt="Pessoa adulta utilizando o par MOVEX PRO em atividade ao ar livre" loading="lazy" /></figure>
-        </div>
-      </section>
-
-      <section className="content-section details-section" aria-labelledby="details-title">
-        <div className="page-width editorial-grid">
-          <div className="section-copy"><h2 id="details-title">Mais praticidade e suporte em cada movimento.</h2>
-            <ul className="details-list">{["Suporte para os dois joelhos: o par vem com duas unidades.", "Compressão ajustável: regule as tiras ao seu conforto.", "Encaixe firme: duas tiras com velcro em cada joelheira.", "Versatilidade para acompanhar caminhadas, trabalho e atividades físicas."].map((detail) => <li key={detail}><Check aria-hidden="true" />{detail}</li>)}</ul>
-            <p>Vista, ajuste as tiras e encontre um encaixe confortável para seguir com suas atividades.</p>
-          </div>
-          <figure className="editorial-image pair-image"><img src={pair.url} alt="Foto real das duas unidades MOVEX PRO lado a lado, formando um par" loading="lazy" /></figure>
         </div>
       </section>
 
