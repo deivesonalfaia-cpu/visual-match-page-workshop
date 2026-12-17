@@ -56,35 +56,35 @@ function Index() {
 
       <section className="content-section problem-section" aria-labelledby="problem-title">
         <div className="page-width editorial-grid">
-          <div className="section-copy"><span className="section-index" aria-hidden="true">01 / SEU DIA A DIA</span><h2 id="problem-title">Seu joelho acompanha o seu dia. Dê a ele mais suporte.</h2><p>Ao caminhar, subir escadas, ficar em pé no trabalho ou treinar, a compressão ajustável pode oferecer sensação de firmeza para acompanhar a sua rotina.</p></div>
+          <div className="section-copy"><h2 id="problem-title">Seu joelho acompanha o seu dia. Dê a ele mais suporte.</h2><p>Ao caminhar, subir escadas, ficar em pé no trabalho ou treinar, a compressão ajustável pode oferecer sensação de firmeza para acompanhar a sua rotina.</p></div>
           <figure className="editorial-image"><img src={supportInUse.url} alt="Joelheira MOVEX PRO em uso durante atividade física" width={1254} height={1254} loading="lazy" /></figure>
         </div>
       </section>
 
       <section className="content-section solution-section" aria-labelledby="solution-title">
         <div className="page-width editorial-grid">
-          <div className="section-copy"><span className="section-index" aria-hidden="true">02 / MOVEX PRO</span><h2 id="solution-title">Um par. <span>Suporte ajustável.</span></h2><p>São duas joelheiras, uma para cada joelho, com compressão ajustável e duas tiras com velcro em cada unidade para regular o encaixe.</p></div>
+          <div className="section-copy"><h2 id="solution-title">Um par. <span>Suporte ajustável.</span></h2><p>São duas joelheiras, uma para cada joelho, com compressão ajustável e duas tiras com velcro em cada unidade para regular o encaixe.</p></div>
           <div className="solution-images"><img className="solution-main" src={product.url} alt="Produto real MOVEX PRO com as tiras ajustáveis em destaque" loading="lazy" /><img className="solution-pair" src={pair.url} alt="As duas joelheiras MOVEX PRO, com detalhes do fechamento e das tiras" loading="lazy" /></div>
         </div>
       </section>
 
       <section className="content-section adjustment-section" aria-labelledby="adjustment-title">
         <div className="page-width editorial-grid">
-          <div className="section-copy"><span className="section-index" aria-hidden="true">03 / AJUSTE</span><h2 id="adjustment-title">Ajuste a compressão ao seu conforto.</h2><p>Posicione a joelheira, envolva as duas tiras e prenda o velcro. Regule o encaixe aos poucos, buscando firmeza sem apertar em excesso.</p></div>
+          <div className="section-copy"><h2 id="adjustment-title">Ajuste a compressão ao seu conforto.</h2><p>Posicione a joelheira, envolva as duas tiras e prenda o velcro. Regule o encaixe aos poucos, buscando firmeza sem apertar em excesso.</p></div>
           <figure className="editorial-image"><img src={adjustmentDetails.url} alt="Detalhe do ajuste da tira e do fechamento em velcro da joelheira MOVEX PRO" width={420} height={420} loading="lazy" /></figure>
         </div>
       </section>
 
       <section className="content-section routine-section" aria-labelledby="routine-title">
         <div className="page-width editorial-grid">
-          <div className="section-copy"><span className="section-index" aria-hidden="true">04 / SUA ROTINA</span><h2 id="routine-title">Do trabalho à caminhada, ajuste ao seu ritmo.</h2><p>Use nas situações em que busca suporte e sensação de firmeza: ao ficar em pé, caminhar, subir escadas ou praticar atividades físicas.</p></div>
+          <div className="section-copy"><h2 id="routine-title">Do trabalho à caminhada, ajuste ao seu ritmo.</h2><p>Use nas situações em que busca suporte e sensação de firmeza: ao ficar em pé, caminhar, subir escadas ou praticar atividades físicas.</p></div>
           <figure className="editorial-image routine-image"><img src={activity.url} alt="Pessoa adulta utilizando o par MOVEX PRO em atividade ao ar livre" loading="lazy" /></figure>
         </div>
       </section>
 
       <section className="content-section details-section" aria-labelledby="details-title">
         <div className="page-width editorial-grid">
-          <div className="section-copy"><span className="section-index" aria-hidden="true">05 / SEU PAR MOVEX PRO</span><h2 id="details-title">Você não está levando apenas uma unidade. É o par completo.</h2>
+          <div className="section-copy"><h2 id="details-title">Você não está levando apenas uma unidade. É o par completo.</h2>
             <ul className="details-list">{["2 joelheiras, uma para cada joelho.", "Tamanho único ajustável.", "Cor preta com verde.", "Duas tiras ajustáveis com velcro por joelheira."].map((detail) => <li key={detail}><Check aria-hidden="true" />{detail}</li>)}</ul>
             <p className="offer-label">Preço do par: <strong>{formatPrice(movexProduct.priceInCents)}.</strong></p>
           </div>
@@ -94,7 +94,7 @@ function Index() {
 
       <section className="content-section protected-section" aria-labelledby="protected-title">
         <div className="page-width">
-          <div className="section-copy protected-heading"><span className="section-index" aria-hidden="true">06 / COMPRA PROTEGIDA</span><h2 id="protected-title">Condições claras para comprar.</h2></div>
+          <div className="section-copy protected-heading"><h2 id="protected-title">Condições claras para comprar.</h2></div>
           <ul className="protected-list">
             <li><Zap aria-hidden="true" /><div><strong>Pix ou cartão</strong><p>Pix com aprovação imediata ou cartão de crédito em até {movexProduct.cardInstallments}x, com juros e condições no checkout.</p></div></li>
             <li><ShieldCheck aria-hidden="true" /><div><strong>Devolução em até {movexProduct.returnWindowDays} dias</strong><p>O prazo começa após o recebimento e segue a política de troca e devolução da loja.</p></div></li>
@@ -106,7 +106,7 @@ function Index() {
       <section className="content-section final-offer-section" aria-labelledby="final-offer-title">
         <div className="page-width editorial-grid">
           <div className="section-copy">
-            <span className="section-index" aria-hidden="true">07 / MOVEX PRO</span>
+            
             <h2 id="final-offer-title">Mais suporte para acompanhar o seu ritmo.</h2>
             <p>Leve o par de joelheiras MOVEX PRO e ajuste a compressão para buscar sensação de firmeza nas suas atividades.</p>
             <div className="final-offer-facts"><strong>MOVEX PRO.</strong><span>1 par — 2 unidades.</span><span>{movexProduct.size}.</span><span>{movexProduct.color}.</span></div>
@@ -121,7 +121,7 @@ function Index() {
       <section className="content-section closing-section" aria-labelledby="closing-title">
         <div className="page-width editorial-grid">
           <div className="section-copy">
-            <span className="section-index" aria-hidden="true">09 / MOVEX PRO</span>
+            
             <h2 id="closing-title">Ajuste o suporte ao seu dia.</h2>
             <p>Conheça o par MOVEX PRO com duas unidades, compressão ajustável e tiras com velcro.</p>
           </div>
