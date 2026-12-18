@@ -1,0 +1,10 @@
+import { useEffect, useState } from "react";
+import { config, formatBRL, withTrackingParams } from "@/config";
+import { trackMetaEvent } from "@/lib/meta-pixel";
+import { metaEvents, getInitiateCheckoutParameters } from "@/lib/analytics";
+export function MobileStickyBuy() {
+ const [visible,setVisible]=useState(false);
+ useEffect(()=>{const onScroll=()=>setVisible(window.scrollY>Math.min(420,window.innerHeight*.65));window.addEventListener("scroll",onScroll,{passive:true});onScroll();return()=>window.removeEventListener("scroll",onScroll)},[]);
+ if(!visible)return null;
+ return <div className="mobile-sticky-buy"><strong>{formatBRL(config.prices.onePair)} <small>o par</small></strong><a href={withTrackingParams(config.checkout.onePair)} onClick={()=>{void trackMetaEvent(metaEvents.initiateCheckout,getInitiateCheckoutParameters())}}>COMPRAR AGORA</a></div>;
+}
