@@ -29,7 +29,7 @@ export const Route = createFileRoute("/")({
 });
 
 function Index() {
-  const ratingReady = config.reviews.AVALIACAO_NOTA.trim() !== "" && config.reviews.AVALIACAO_TOTAL.trim() !== "";
+  const ratingReady = config.AVALIACAO_NOTA.trim() !== "" && config.AVALIACAO_TOTAL.trim() !== "";
   return <>
     <main>
       <section className="hero-section" aria-labelledby="hero-title">
@@ -107,7 +107,7 @@ function Index() {
         </div>
       </section>
 
-      {config.bonus.BONUS_ATIVO && <section className="content-section bonus-section" aria-labelledby="bonus-title">
+      {config.BONUS_ATIVO && <section className="content-section bonus-section" aria-labelledby="bonus-title">
         <div className="page-width"><h2 id="bonus-title">{config.copy.bonusTitle}</h2><BonusCards /></div>
       </section>}
 
