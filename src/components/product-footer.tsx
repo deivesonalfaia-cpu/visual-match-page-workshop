@@ -1,20 +1,4 @@
-import { movexProduct, movexStore } from "@/lib/movex-product";
-
+import { config } from "@/config";
 export function ProductFooter() {
-  return (
-    <footer className="product-footer">
-      <div className="page-width footer-grid">
-        <div className="footer-identity">
-          <div className="wordmark">MOVEX<span>PRO</span></div>
-          <p>Par de joelheiras de compressão ajustável, com 2 unidades.</p>
-          <a className="footer-contact" href={movexStore.whatsappUrl} target="_blank" rel="noreferrer" aria-label={`Falar com a ${movexStore.name} pelo WhatsApp ${movexStore.whatsappDisplay}`}>WhatsApp: {movexStore.whatsappDisplay}</a>
-          <p>© 2026 {movexStore.name}</p>
-        </div>
-        <div className="footer-policies" aria-label="Condições da oferta">
-          <p><strong>Troca e devolução</strong>Devolução em até {movexProduct.returnWindowDays} dias após o recebimento, conforme a política da loja.</p>
-          <p><strong>Entrega</strong>{movexProduct.deliveryInfo}.</p>
-        </div>
-      </div>
-    </footer>
-  );
+ return <footer className="product-footer"><div className="page-width footer-grid"><div className="footer-identity"><div className="wordmark">MOVEX<span>PRO</span></div><p>Par de joelheiras de compressão ajustável, com 2 unidades.</p>{config.brand.cnpj!=="[PREENCHER]"&&<p>CNPJ: {config.brand.cnpj}</p>}<a className="footer-contact" href={config.brand.whatsappUrl} target="_blank" rel="noreferrer">WhatsApp: {config.brand.whatsappDisplay}</a><p>Compra segura • Seus dados protegidos</p></div><div className="footer-policies"><p><strong>Troca e devolução</strong>{config.policies.returnsUrl?<a href={config.policies.returnsUrl}>Consulte a política de troca e devolução</a>:"Política de devolução em até 7 dias após o recebimento."}</p><p><strong>Entrega</strong>{config.policies.deliveryUrl?<a href={config.policies.deliveryUrl}>Consulte a política de entrega</a>:config.product.deliveryTime}</p>{config.seals.reclameAquiUrl&&<a href={config.seals.reclameAquiUrl} target="_blank" rel="noreferrer">Reclame AQUI</a>}{config.seals.secureSiteUrl&&<a href={config.seals.secureSiteUrl} target="_blank" rel="noreferrer">Site seguro</a>}</div></div></footer>;
 }
