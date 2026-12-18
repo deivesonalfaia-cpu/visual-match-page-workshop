@@ -1,17 +1,14 @@
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { config, formatBRL } from "@/config";
 const questions = [
- {question:"Vem 1 ou 2 unidades?",answer:"Cada par vem com 2 joelheiras, uma para cada joelho."},
+ {question:"Vem 1 ou 2 unidades?",answer:`Você escolhe: o par vem com 2 joelheiras, uma para cada joelho, e também vendemos 1 unidade.`},
  {question:"Qual é o tamanho?",answer:"Tamanho único, com ajuste feito pelas tiras de velcro."},
- {question:"Como ajusto as tiras?",answer:"Posicione a joelheira, envolva as duas tiras, prenda o velcro e regule aos poucos, buscando firmeza sem apertar em excesso."},
- ...(config.faq.slipAnswer.trim() ? [{question:"Ela escorrega durante o uso?",answer:config.faq.slipAnswer}] : []),
- {question:"Qual é o valor?",answer:`O par com 2 unidades custa ${formatBRL(config.prices.onePair)} (condições dos kits maiores acima).`},
- {question:"Quais as formas de pagamento?",answer:`Pix com aprovação imediata ou cartão de crédito em até ${config.product.installments}x, com juros e condições mostrados no checkout.`},
+ {question:"Como ajusto as tiras?",answer:"Posicione a joelheira, envolva as duas tiras e prenda o velcro. Regule aos poucos, buscando firmeza sem apertar em excesso."},
+ {question:"Qual é o valor?",answer:`O par com 2 unidades custa ${formatBRL(config.PRECO_PAR)} e a unidade custa ${formatBRL(config.PRECO_UNIDADE)}. O par sai mais em conta por joelheira.`},
+ {question:"Quais as formas de pagamento?",answer:`Pix com aprovação imediata ou cartão de crédito em até ${config.product.PARCELAS}x, com juros e condições mostrados no checkout.`},
  {question:"Qual é o prazo de entrega?",answer:`${config.PRAZO_ENTREGA.startsWith("[PREENCHER") ? "Consulte o prazo estimado no checkout informando seu CEP" : config.PRAZO_ENTREGA}. O frete é grátis para todo o Brasil.`},
  {question:"Existe garantia ou troca?",answer:`Devolução em até ${config.product.returnDays} dias após o recebimento, conforme a política da loja.`},
  {question:"Como falo com a loja?",answer:`Pelo WhatsApp: ${config.brand.whatsappDisplay}.`},
- ...(config.product.material.trim() ? [{question:"Qual é o material?",answer:config.product.material}] : []),
- ...(config.faq.materialAnswer.trim() ? [{question:"Informações adicionais sobre o material",answer:config.faq.materialAnswer}] : []),
 ];
 export function ProductFaq() {
  const jsonLd = {"@context":"https://schema.org","@type":"FAQPage","mainEntity":questions.map(q=>({"@type":"Question",name:q.question,acceptedAnswer:{"@type":"Answer",text:q.answer}}))};
