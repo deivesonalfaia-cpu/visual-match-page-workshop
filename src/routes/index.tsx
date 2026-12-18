@@ -15,25 +15,20 @@ import activity from "@/assets/movex-em-atividade.webp.asset.json";
 import product from "@/assets/movex-produto.jpg.asset.json";
 import supportInUse from "@/assets/movex-suporte-em-uso.png.asset.json";
 import adjustmentDetails from "@/assets/movex-detalhes-ajuste.avif.asset.json";
-
-export const Route = createFileRoute("/")({
+export const Route=createFileRoute("/")({
  head:()=>({meta:[
   {title:"MOVEX PRO — Joelheira de Compressão Ajustável | a partir de R$ 59,90"},
   {name:"description",content:"Joelheira MOVEX PRO de compressão ajustável, com opção de 1 unidade ou par com 2 joelheiras. Frete grátis para todo o Brasil."},
   {property:"og:title",content:"MOVEX PRO — Joelheira de Compressão Ajustável | a partir de R$ 59,90"},
   {property:"og:description",content:"Escolha 1 joelheira ou o par com 2 unidades. Suporte ajustável e conforto para sua rotina."},
   {property:"og:type",content:"website"},{name:"twitter:card",content:"summary_large_image"}
- ]}),
- component:Index
+ ]}),component:Index
 });
 function Index(){
  const ratingReady=config.AVALIACAO_NOTA.trim()!==""&&config.AVALIACAO_TOTAL.trim()!=="";
- return <>
- <main>
+ return <><main>
   <section className="hero-section" aria-labelledby="hero-title"><div className="page-width hero-grid"><div className="hero-intro">
-   <p className="eyebrow">MOVEX PRO • SUPORTE AJUSTÁVEL</p>
-   <h1 id="hero-title">{config.copy.heroTitle}</h1>
-   <p className="hero-subtitle">{config.copy.heroSubtitle}</p>
+   <p className="eyebrow">MOVEX PRO • SUPORTE AJUSTÁVEL</p><h1 id="hero-title">{config.copy.heroTitle}</h1><p className="hero-subtitle">{config.copy.heroSubtitle}</p>
    <ProductGallery/>
    <div className="hero-trust-line"><span>Pix com aprovação imediata</span><span>Cartão em até {config.product.PARCELAS}x</span><span>Frete grátis</span><span>Devolução em até 7 dias</span></div>
    {ratingReady&&<p className="customer-rating"><strong>★ {config.AVALIACAO_NOTA}/5</strong> • {config.AVALIACAO_TOTAL} avaliações</p>}
@@ -49,6 +44,5 @@ function Index(){
   <section className="content-section guarantee-section"><div className="page-width"><Guarantee/></div></section>
   <section className="content-section final-offer-section" aria-labelledby="final-title"><div className="page-width final-offer-grid"><div className="section-copy"><h2 id="final-title">{config.copy.finalTitle}</h2><p>Um par completo, com duas joelheiras de compressão ajustável para acompanhar suas atividades.</p><p className="final-price">{formatBRL(config.PRECO_PAR)} <small>o par (2 unidades)</small></p><PurchaseButton/></div><figure className="editorial-image"><img src={pair.url} alt="Par MOVEX PRO com duas joelheiras preto e verde" width={1254} height={1254} loading="lazy"/></figure></div></section>
   <ProductFaq/>
- </main><ProductFooter/><MobileStickyBuy/>
- </>;
+ </main><ProductFooter/><MobileStickyBuy/></>;
 }
