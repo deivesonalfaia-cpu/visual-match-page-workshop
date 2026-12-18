@@ -7,7 +7,7 @@ const questions = [
  ...(config.faq.slipAnswer.trim() ? [{question:"Ela escorrega durante o uso?",answer:config.faq.slipAnswer}] : []),
  {question:"Qual é o valor?",answer:`O par com 2 unidades custa ${formatBRL(config.prices.onePair)} (condições dos kits maiores acima).`},
  {question:"Quais as formas de pagamento?",answer:`Pix com aprovação imediata ou cartão de crédito em até ${config.product.installments}x, com juros e condições mostrados no checkout.`},
- {question:"Qual é o prazo de entrega?",answer:`${config.product.deliveryTime}. O frete é grátis para todo o Brasil.`},
+ {question:"Qual é o prazo de entrega?",answer:`${config.PRAZO_ENTREGA}. O frete é grátis para todo o Brasil.`},
  {question:"Existe garantia ou troca?",answer:`Devolução em até ${config.product.returnDays} dias após o recebimento, conforme a política da loja.`},
  {question:"Como falo com a loja?",answer:`Pelo WhatsApp: ${config.brand.whatsappDisplay}.`},
  ...(config.product.material.trim() ? [{question:"Qual é o material?",answer:config.product.material}] : []),
