@@ -12,42 +12,30 @@ export const config = {
     unitsPerPair: 2,
     strapsPerKnee: 2,
     returnDays: 7,
-    installments: 12,
+    PARCELAS: 12,
     freeShipping: true,
-    material: "",
   },
-  prices: {
-    onePair: 8990,
-    twoPairs: 15990, // provisório: confirmar antes de anunciar
-    threePairs: 21990, // provisório: confirmar antes de anunciar
-    crossedOnePair: 0, // preencher apenas se houver preço anterior comprovável
-    crossedTwoPairs: 0,
-    crossedThreePairs: 0,
-  },
-  checkout: {
-    onePair: "https://pay.kaiross.com.br/MZI8indvfG7i",
-    twoPairs: "https://pay.kaiross.com.br/MZI8indvfG7i",
-    threePairs: "https://pay.kaiross.com.br/MZI8indvfG7i",
-  },
-  offer: {
-    endsEveryDayAt: "23:59:59",
-    label: "OFERTA ESPECIAL • PAR COM 2 JOELHEIRAS • FRETE GRÁTIS PARA TODO O BRASIL",
-  },
-  ID_PIXEL: "",
-  CNPJ: "[PREENCHER]",
+  PRECO_UNIDADE: 5990,
+  PRECO_PAR: 8990,
+  LINK_CHECKOUT_UNIDADE: "https://pay.kaiross.com.br/nJKHd1lRla4D",
+  LINK_CHECKOUT_PAR: "https://pay.kaiross.com.br/MZI8indvfG7i",
+  PRECO_RISCADO_UNIDADE: "",
+  DATA_LIMITE_OFERTA: "23:59:59",
   PRAZO_ENTREGA: "[PREENCHER: ex. 5 a 10 dias úteis]",
+  CNPJ: "[PREENCHER]",
   AVALIACAO_NOTA: "",
   AVALIACAO_TOTAL: "",
   BONUS_ATIVO: false,
-  pixel: { contentId: "movex-pro-par" },
-  socialVideos: [] as Array<{ title: string; name: string; city: string; url: string; poster?: string }>,
-  testimonials: [] as Array<{ quote: string; name: string; city: string; photo?: string }>,
-  bonus: {
-    ebookTitle: "[PREENCHER: título do e-book]",
-    videoTitle: "[PREENCHER: título do mini-treino]",
+  ID_PIXEL: "",
+  VIDEOS_CLIENTES: [] as Array<{ title?: string; name: string; city: string; url: string; poster?: string }>,
+  DEPOIMENTOS: [] as Array<{ quote: string; name: string; city: string; photo?: string }>,
+  SELOS: [] as Array<{ name: string; url: string }>,
+  BONUS: {
+    ebookTitle: "",
+    ebookValue: "",
+    videoTitle: "",
+    videoValue: "",
   },
-  faq: { slipAnswer: "" },
-  seals: { reclameAquiUrl: "", secureSiteUrl: "" },
   policies: { returnsUrl: "", deliveryUrl: "" },
   copy: {
     heroTitle: "Mais suporte para os dois joelhos. Em um único par.",
@@ -55,7 +43,7 @@ export const config = {
     benefitsTitle: "Por que a MOVEX PRO?",
     dailyTitle: "Do trabalho à caminhada, ajuste ao seu ritmo",
     adjustmentTitle: "Ajuste a compressão ao seu conforto",
-    offersTitle: "Escolha o seu kit",
+    offersTitle: "Escolha a sua opção",
     bonusTitle: "Bônus grátis na compra",
     testimonialsTitle: "Quem usa, recomenda",
     guaranteeTitle: "Garantia de 7 dias",
@@ -63,18 +51,16 @@ export const config = {
   },
 } as const;
 
+export const PRECO_RISCADO_PAR = config.PRECO_UNIDADE * 2;
+export const ECONOMIA_PAR_PERCENTUAL = Math.round(((PRECO_RISCADO_PAR - config.PRECO_PAR) / PRECO_RISCADO_PAR) * 100);
+export const PRECO_POR_JOELHEIRA = config.PRECO_PAR / 2;
+
 export const formatBRL = (cents: number) =>
   new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" }).format(cents / 100);
 
-export const installmentValue = (cents: number) =>
-  formatBRL(Math.round(cents / config.product.installments));
-
-export const savingsPercent = (reference: number, current: number) =>
-  reference > current ? Math.round((1 - current / reference) * 100) : 0;
-
 export function dailyOfferDeadline(now = new Date()) {
   const deadline = new Date(now);
-  const [h, m, s] = config.offer.endsEveryDayAt.split(":").map(Number);
+  const [h, m, s] = config.DATA_LIMITE_OFERTA.split(":").map(Number);
   deadline.setHours(h ?? 23, m ?? 59, s ?? 59, 999);
   if (now >= deadline) deadline.setDate(deadline.getDate() + 1);
   return deadline;
