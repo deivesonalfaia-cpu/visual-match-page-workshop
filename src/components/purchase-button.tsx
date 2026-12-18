@@ -2,9 +2,15 @@ import { ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { config, formatBRL, withTrackingParams } from "@/config";
 import { trackMetaEvent } from "@/lib/meta-pixel";
-import { getInitiateCheckoutParameters, metaEvents } from "@/lib/analytics";
+import { metaEvents } from "@/lib/analytics";
 type Props = { compact?: boolean };
 export function PurchaseButton({ compact = false }: Props) {
- const url = withTrackingParams(config.checkout.onePair);
- return <div className={compact ? "purchase-wrap compact" : "purchase-wrap"}><p className="purchase-return">Devolução em até {config.product.returnDays} dias</p><Button asChild className={compact ? "purchase-button mobile-purchase-button" : "purchase-button"}><a href={url} onClick={()=>{void trackMetaEvent(metaEvents.initiateCheckout,getInitiateCheckoutParameters())}}>COMPRAR AGORA <span>{formatBRL(config.prices.onePair)} o par</span><ArrowUpRight aria-hidden="true"/></a></Button></div>;
+ const url = withTrackingParams(config.LINK_CHECKOUT_PAR);
+ return <div className={compact ? "purchase-wrap compact" : "purchase-wrap"}>
+  <p className="purchase-return">Devolução em até 7 dias após o recebimento</p>
+  <Button asChild className={compact ? "purchase-button mobile-purchase-button" : "purchase-button"}>
+   <a href={url} onClick={()=>{void trackMetaEvent(metaEvents.initiateCheckout,{content_name:"MOVEX PRO par",value:config.PRECO_PAR/100,currency:"BRL",num_items:2});}}>COMPRAR O PAR — {formatBRL(config.PRECO_PAR)} <ArrowUpRight aria-hidden="true"/></a>
+  </Button>
+  <a className="unit-checkout-link" href={withTrackingParams(config.LINK_CHECKOUT_UNIDADE)} onClick={()=>{void trackMetaEvent(metaEvents.initiateCheckout,{content_name:"MOVEX PRO unidade",value:config.PRECO_UNIDADE/100,currency:"BRL",num_items:1});}}>Prefere testar com 1 unidade? {formatBRL(config.PRECO_UNIDADE)}</a>
+ </div>;
 }
