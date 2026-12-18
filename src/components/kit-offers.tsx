@@ -11,7 +11,7 @@ function CheckoutLink({ url, value, label }: {url:string;value:number;label:stri
 export function KitOffers() {
  return <div className="kit-grid two-offers-grid">
   <article className="kit-card kit-card-best pair-offer-card">
-   <span className="best-label">⭐ MAIS VENDIDO • MELHOR OFERTA</span>
+   <span className="best-label">⭐ MELHOR OFERTA • PAR COM 2 UNIDADES</span>
    <img className="kit-product-photo" src={pairPhoto.url} alt="Par MOVEX PRO com duas joelheiras preto e verde" width={900} height={900} loading="lazy"/>
    <h3>1 par (2 joelheiras)</h3>
    <del>{formatBRL(PRECO_RISCADO_PAR)}</del>
