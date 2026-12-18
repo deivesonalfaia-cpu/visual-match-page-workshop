@@ -1,5 +1,5 @@
 import { config } from "@/config";
-export const metaPixelId = config.pixel.ID_PIXEL;
+export const metaPixelId = config.ID_PIXEL;
 export const metaPixelContentId = config.pixel.contentId;
 export const metaEvents = { pageView: "PageView", viewContent: "ViewContent", initiateCheckout: "InitiateCheckout" } as const;
 export type MetaEventName = (typeof metaEvents)[keyof typeof metaEvents];
