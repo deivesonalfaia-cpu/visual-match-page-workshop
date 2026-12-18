@@ -22,7 +22,7 @@ export const config = {
     onePair: 8990,
     twoPairs: 15990, // provisório: confirme antes de anunciar
     threePairs: 21990, // provisório: confirme antes de anunciar
-    crossedOnePair: 14990, // provisório: confirme o preço de referência
+    crossedOnePair: 0, // preencher somente após confirmar preço de referência real
     crossedTwoPairs: 0, // preencher somente com preço de referência real
     crossedThreePairs: 0, // preencher somente com preço de referência real
   },
@@ -35,7 +35,7 @@ export const config = {
     endsEveryDayAt: "23:59:59",
     label: "OFERTA ESPECIAL • PAR COM 2 JOELHEIRAS • FRETE GRÁTIS PARA TODO O BRASIL",
   },
-  pixel: { ID_PIXEL: "", contentId: "movex-pro-par" },
+  ID_PIXEL: "",\n  CNPJ: "[PREENCHER]",\n  PRAZO_ENTREGA: "[PREENCHER: ex. 5 a 10 dias úteis]",\n  AVALIACAO_NOTA: "",\n  AVALIACAO_TOTAL: "",\n  BONUS_ATIVO: false,\n  pixel: { contentId: "movex-pro-par" },
   reviews: { AVALIACAO_NOTA: "", AVALIACAO_TOTAL: "" },
   socialVideos: [] as Array<{ title: string; name: string; city: string; url: string; poster?: string }>,
   testimonials: [] as Array<{ quote: string; name: string; city: string; photo?: string }>,
