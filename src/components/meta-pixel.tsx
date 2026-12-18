@@ -8,6 +8,6 @@ export function MetaPixel() {
  const pathname=useLocation({select:l=>l.pathname});
  const [allowed,setAllowed]=useState(false);
  useEffect(()=>{if(!config.ID_PIXEL.trim()){setAllowed(false);return;}let active=true;const sync=()=>{void syncMetaPixelPermission().then(v=>{if(active)setAllowed(v)})};sync();const off=onConsentChange(sync);return()=>{active=false;off()}},[]);
- useEffect(()=>{if(!allowed||!config.pixel.ID_PIXEL.trim()||pathname!=="/")return;void trackMetaEvent(metaEvents.viewContent,getViewContentParameters())},[allowed,pathname]);
+ useEffect(()=>{if(!allowed||!config.ID_PIXEL.trim()||pathname!=="/")return;void trackMetaEvent(metaEvents.viewContent,getViewContentParameters())},[allowed,pathname]);
  return null;
 }
