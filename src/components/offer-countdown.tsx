@@ -1,0 +1,3 @@
+import { useEffect, useState } from "react";
+import { config, dailyOfferDeadline } from "@/config";
+export function OfferCountdown(){const [remaining,setRemaining]=useState("00:00:00");useEffect(()=>{const update=()=>{const now=new Date();let end=dailyOfferDeadline(now);const sec=Math.max(0,Math.floor((end.getTime()-now.getTime())/1000));setRemaining([Math.floor(sec/3600),Math.floor(sec%3600/60),sec%60].map(n=>String(n).padStart(2,"0")).join(":"));};update();const timer=window.setInterval(update,1000);return()=>window.clearInterval(timer)},[]);return <div className="offer-topbar"><strong>{config.offer.label}</strong><span>A oferta de hoje termina em <b>{remaining}</b></span></div>}
