@@ -13,7 +13,7 @@ import { MobileStickyBuy } from "@/components/mobile-sticky-buy";
 import { config, formatBRL, installmentValue } from "@/config";
 import product from "@/assets/movex-produto.jpg.asset.json";
 import pair from "@/assets/movex-par.jpg.asset.json";
-import activity from "@/assets/movex-em-atividade.webp.asset.json";
+import activity from "@/assets/movex-em-atividade.webp.asset.json";\nimport product from "@/assets/movex-produto.jpg.asset.json";\nimport supportInUse from "@/assets/movex-suporte-em-uso.png.asset.json";
 import supportInUse from "@/assets/movex-suporte-em-uso.png.asset.json";
 import adjustmentDetails from "@/assets/movex-detalhes-ajuste.avif.asset.json";
 
@@ -60,7 +60,7 @@ function Index() {
    </section>
 
    <section className="content-section benefits-section" aria-labelledby="benefits-title">
-    <div className="page-width"><h2 id="benefits-title">{config.copy.benefitsTitle}</h2><BenefitCards /></div>
+    <div className="page-width"><h2 id="benefits-title">{config.copy.benefitsTitle}</h2><BenefitCards /><div className="product-image-pair"><img src={product.url} alt="Joelheira MOVEX PRO em detalhe" width={900} height={900} loading="lazy"/><img src={supportInUse.url} alt="Joelheira MOVEX PRO em uso" width={900} height={900} loading="lazy"/></div></div>
    </section>
 
    <section className="content-section routine-section" aria-labelledby="routine-title">
