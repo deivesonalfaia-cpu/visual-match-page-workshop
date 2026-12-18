@@ -41,13 +41,13 @@ function Index() {
             <ProductGallery />
             <div className="hero-trust-line">
               <span>Pix com aprovação imediata</span>
-              <span>Cartão em até {config.product.installments}x</span>
+              <span>Cartão em até {config.product.PARCELAS}x</span>
               <span>Frete grátis</span>
               <span>Devolução em até 7 dias</span>
             </div>
             {ratingReady && <p className="customer-rating"><strong>★ {config.AVALIACAO_NOTA}/5</strong> • {config.AVALIACAO_TOTAL} avaliações</p>}
             <div className="hero-offer">
-              <p className="hero-price">{formatBRL(config.prices.onePair)} <small>o par (2 unidades)</small></p>
+              <p className="hero-price">{formatBRL(config.PRECO_PAR)} <small>o par (2 unidades)</small></p>
               <PurchaseButton />
             </div>
           </div>
