@@ -3,7 +3,6 @@ export const config = {
     name: "MOVEX PRO",
     whatsappDisplay: "(93) 99112-5723",
     whatsappUrl: "https://wa.me/5593991125723",
-    cnpj: "[PREENCHER]",
     logoUrl: "",
   },
   product: {
@@ -15,16 +14,15 @@ export const config = {
     returnDays: 7,
     installments: 12,
     freeShipping: true,
-    deliveryTime: "[PREENCHER: ex. 5 a 10 dias úteis]",
     material: "",
   },
   prices: {
     onePair: 8990,
-    twoPairs: 15990, // provisório: confirme antes de anunciar
-    threePairs: 21990, // provisório: confirme antes de anunciar
-    crossedOnePair: 0, // preencher somente após confirmar preço de referência real
-    crossedTwoPairs: 0, // preencher somente com preço de referência real
-    crossedThreePairs: 0, // preencher somente com preço de referência real
+    twoPairs: 15990, // provisório: confirmar antes de anunciar
+    threePairs: 21990, // provisório: confirmar antes de anunciar
+    crossedOnePair: 0, // preencher apenas se houver preço anterior comprovável
+    crossedTwoPairs: 0,
+    crossedThreePairs: 0,
   },
   checkout: {
     onePair: "https://pay.kaiross.com.br/MZI8indvfG7i",
@@ -35,16 +33,20 @@ export const config = {
     endsEveryDayAt: "23:59:59",
     label: "OFERTA ESPECIAL • PAR COM 2 JOELHEIRAS • FRETE GRÁTIS PARA TODO O BRASIL",
   },
-  ID_PIXEL: "",\n  CNPJ: "[PREENCHER]",\n  PRAZO_ENTREGA: "[PREENCHER: ex. 5 a 10 dias úteis]",\n  AVALIACAO_NOTA: "",\n  AVALIACAO_TOTAL: "",\n  BONUS_ATIVO: false,\n  pixel: { contentId: "movex-pro-par" },
-  reviews: { AVALIACAO_NOTA: "", AVALIACAO_TOTAL: "" },
+  ID_PIXEL: "",
+  CNPJ: "[PREENCHER]",
+  PRAZO_ENTREGA: "[PREENCHER: ex. 5 a 10 dias úteis]",
+  AVALIACAO_NOTA: "",
+  AVALIACAO_TOTAL: "",
+  BONUS_ATIVO: false,
+  pixel: { contentId: "movex-pro-par" },
   socialVideos: [] as Array<{ title: string; name: string; city: string; url: string; poster?: string }>,
   testimonials: [] as Array<{ quote: string; name: string; city: string; photo?: string }>,
   bonus: {
-    BONUS_ATIVO: false,
     ebookTitle: "[PREENCHER: título do e-book]",
     videoTitle: "[PREENCHER: título do mini-treino]",
   },
-  faq: { slipAnswer: "", materialAnswer: "" },
+  faq: { slipAnswer: "" },
   seals: { reclameAquiUrl: "", secureSiteUrl: "" },
   policies: { returnsUrl: "", deliveryUrl: "" },
   copy: {
