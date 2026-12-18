@@ -13,6 +13,8 @@ import { useEffect, type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { MetaPixel } from "../components/meta-pixel";
+import { Countdown } from "../components/countdown";
+import { config } from "../config";
 
 function NotFoundComponent() {
   return (
