@@ -9,7 +9,7 @@ import { SocialProof, Testimonials } from "@/components/social-proof";
 import { BonusCards } from "@/components/bonus-cards";
 import { Guarantee } from "@/components/guarantee";
 import { MobileStickyBuy } from "@/components/mobile-sticky-buy";
-import { config, formatBRL, installmentValue } from "@/config";
+import { config, formatBRL } from "@/config";
 import product from "@/assets/movex-produto.jpg.asset.json";
 import pair from "@/assets/movex-par.jpg.asset.json";
 import activity from "@/assets/movex-em-atividade.webp.asset.json";
@@ -18,10 +18,10 @@ import adjustmentDetails from "@/assets/movex-detalhes-ajuste.avif.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({ meta: [
-    { title: "MOVEX PRO — Par de Joelheiras de Compressão Ajustável | R$ 89,90" },
-    { name: "description", content: "Par com 2 joelheiras MOVEX PRO, compressão ajustável e suporte para acompanhar sua rotina. Frete grátis para todo o Brasil." },
-    { property: "og:title", content: "MOVEX PRO — Mais suporte para os dois joelhos" },
-    { property: "og:description", content: "Duas joelheiras ajustáveis, uma para cada joelho. Conheça a MOVEX PRO." },
+    { title: "MOVEX PRO — Joelheira de Compressão Ajustável | a partir de R$ 59,90" },
+    { name: "description", content: "Joelheira MOVEX PRO de compressão ajustável, com opção de 1 unidade ou par com 2 joelheiras. Frete grátis para todo o Brasil." },
+    { property: "og:title", content: "MOVEX PRO — Joelheira de Compressão Ajustável | a partir de R$ 59,90" },
+    { property: "og:description", content: "Escolha 1 joelheira ou o par com 2 unidades. Suporte ajustável e conforto para sua rotina." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary_large_image" },
   ] }),
@@ -54,7 +54,7 @@ function Index() {
         </div>
       </section>
 
-      {config.socialVideos.length > 0 && <section className="content-section social-section" aria-labelledby="social-title">
+      {config.VIDEOS_CLIENTES.length > 0 && <section className="content-section social-section" aria-labelledby="social-title">
         <div className="page-width"><h2 id="social-title">Quem usa, recomenda</h2><SocialProof /></div>
       </section>}
 
@@ -103,7 +103,7 @@ function Index() {
           <h2 id="offers-title">{config.copy.offersTitle}</h2>
           <p className="section-lead">Escolha a quantidade que faz sentido para você.</p>
           <KitOffers />
-          <p className="offer-deadline-note">Condição diária válida até hoje, às 23h59 (horário de Brasília). A contagem reinicia automaticamente.</p>
+          <p className="offer-deadline-note">Oferta válida até hoje às 23h59.</p>
         </div>
       </section>
 
@@ -111,7 +111,7 @@ function Index() {
         <div className="page-width"><h2 id="bonus-title">{config.copy.bonusTitle}</h2><BonusCards /></div>
       </section>}
 
-      {config.testimonials.length > 0 && <section className="content-section testimonials-section" aria-labelledby="testimonials-title">
+      {config.DEPOIMENTOS.length > 0 && <section className="content-section testimonials-section" aria-labelledby="testimonials-title">
         <div className="page-width"><h2 id="testimonials-title">{config.copy.testimonialsTitle}</h2><Testimonials /></div>
       </section>}
 
