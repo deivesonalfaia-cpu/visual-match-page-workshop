@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { useEffect } from "react";
 import { ProductGallery } from "@/components/product-gallery";
 import { PurchaseButton } from "@/components/purchase-button";
 import { ProductFaq } from "@/components/product-faq";
@@ -24,6 +25,11 @@ export const Route=createFileRoute("/")({
  ]}),component:Index
 });
 function Index(){
+ useEffect(()=>{
+  if ("scrollRestoration" in window.history) window.history.scrollRestoration = "manual";
+  if (window.location.hash) window.history.replaceState(null, "", window.location.pathname + window.location.search);
+  window.scrollTo(0, 0);
+ }, []);
  const ratingReady=config.AVALIACAO_NOTA.trim()!==""&&config.AVALIACAO_TOTAL.trim()!=="";
  return <><main>
   <section className="hero-section" aria-labelledby="hero-title"><div className="page-width hero-grid"><div className="hero-intro">
