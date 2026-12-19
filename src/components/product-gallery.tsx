@@ -15,7 +15,6 @@ export function ProductGallery() {
           muted
           loop
           playsInline
-          controls
           preload="metadata"
           aria-label="Vídeo de demonstração da joelheira MOVEX PRO"
         />
