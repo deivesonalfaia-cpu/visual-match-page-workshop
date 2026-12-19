@@ -127,7 +127,7 @@ function RootComponent() {
     <QueryClientProvider client={queryClient}>
       <MetaPixel />
       <div className="offer-marquee" role="region" aria-label="Oferta especial">
-        <div className="offer-marquee__copy">OFERTA ESPECIAL • PAR COM 2 JOELHEIRAS POR {new Intl.NumberFormat("pt-BR",{style:"currency",currency:"BRL"}).format(config.PRECO_PAR/100)} • FRETE GRÁTIS PARA TODO O BRASIL</div>
+        <div className="offer-marquee__copy">CONDIÇÃO ESPECIAL POR TEMPO LIMITADO!</div>
         <Countdown />
       </div>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
