@@ -32,7 +32,7 @@ function Index(){
    <ProductGallery/>
    <div className="hero-trust-line"><span>Pix com aprovação imediata</span><span>Cartão em até {config.product.PARCELAS}x</span><span>Frete grátis</span><span>Devolução em até 7 dias</span></div>
    {ratingReady&&<p className="customer-rating"><strong>★ {config.AVALIACAO_NOTA}/5</strong> • {config.AVALIACAO_TOTAL} avaliações</p>}
-   <div className="hero-offer"><PurchaseButton showUnitLink/></div>
+   <div className="hero-offer"><PurchaseButton showUnitLink scrollToOffers/></div>
   </div></div></section>
   {config.VIDEOS_CLIENTES.length>0&&<section className="content-section social-section" aria-labelledby="social-title"><div className="page-width"><h2 id="social-title">Quem usa, recomenda</h2><SocialProof/></div></section>}
   <section className="content-section benefits-section" aria-labelledby="benefits-title"><div className="page-width"><h2 id="benefits-title">{config.copy.benefitsTitle}</h2><BenefitCards/><div className="product-image-pair"><img src={product.url} alt="Joelheira MOVEX PRO em detalhe" width={900} height={900} loading="lazy"/><img src={supportInUse.url} alt="Joelheira MOVEX PRO em uso" width={900} height={900} loading="lazy"/></div></div></section>
