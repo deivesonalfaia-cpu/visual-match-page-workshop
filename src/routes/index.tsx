@@ -8,7 +8,6 @@ import { KitOffers } from "@/components/kit-offers";
 import { SocialProof, Testimonials } from "@/components/social-proof";
 import { BonusCards } from "@/components/bonus-cards";
 import { Guarantee } from "@/components/guarantee";
-import { MobileStickyBuy } from "@/components/mobile-sticky-buy";
 import { config, formatBRL } from "@/config";
 import pair from "@/assets/movex-par.jpg.asset.json";
 import activity from "@/assets/movex-em-atividade.webp.asset.json";
@@ -44,5 +43,5 @@ function Index(){
   <section className="content-section guarantee-section"><div className="page-width"><Guarantee/></div></section>
   <section className="content-section final-offer-section" aria-labelledby="final-title"><div className="page-width final-offer-grid"><div className="section-copy"><h2 id="final-title">{config.copy.finalTitle}</h2><p>Um par completo, com duas joelheiras de compressão ajustável para acompanhar suas atividades.</p><p className="final-price">{formatBRL(config.PRECO_PAR)} <small>o par (2 unidades)</small></p><PurchaseButton/></div><figure className="editorial-image"><img src={pair.url} alt="Par MOVEX PRO com duas joelheiras preto e verde" width={1254} height={1254} loading="lazy"/></figure></div></section>
   <ProductFaq/>
- </main><ProductFooter/><MobileStickyBuy/></>;
+ </main><ProductFooter/></>;
 }
