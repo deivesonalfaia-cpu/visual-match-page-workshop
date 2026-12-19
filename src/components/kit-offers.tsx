@@ -23,7 +23,7 @@ export function KitOffers() {
    <CheckoutLink url={config.LINK_CHECKOUT_PAR} value={config.PRECO_PAR} label="COMPRAR O PAR"/>
   </article>
   <article className="kit-card unit-offer-card">
-   <span className="unit-label">Pra testar</span>
+   <span className="unit-label">ESSENCIAL</span>
    <img className="kit-product-photo" src={singlePhoto.url} alt="Uma joelheira MOVEX PRO preto e verde" width={900} height={900} loading="lazy"/>
    <h3>1 joelheira</h3>
    {config.PRECO_RISCADO_UNIDADE.trim()!==""&&<del>{config.PRECO_RISCADO_UNIDADE}</del>}
