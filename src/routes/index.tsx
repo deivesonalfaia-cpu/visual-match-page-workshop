@@ -15,8 +15,9 @@ import activity from "@/assets/movex-em-atividade.webp.asset.json";
 import product from "@/assets/movex-produto.jpg.asset.json";
 import supportInUse from "@/assets/movex-suporte-em-uso.png.asset.json";
 import adjustmentDetails from "@/assets/movex-detalhes-ajuste.avif.asset.json";
+import videoPoster from "@/assets/movex-demonstracao-capa.jpg.asset.json";
 export const Route=createFileRoute("/")({
- head:()=>({meta:[
+ head:()=>({links:[{rel:"preload",as:"image",href:videoPoster.url,fetchPriority:"high"}],meta:[
   {title:"MOVEX PRO — Joelheira de Compressão Ajustável | a partir de R$ 59,90"},
   {name:"description",content:"Joelheira MOVEX PRO de compressão ajustável, com opção de 1 unidade ou par com 2 joelheiras. Frete grátis para todo o Brasil."},
   {property:"og:title",content:"MOVEX PRO — Joelheira de Compressão Ajustável | a partir de R$ 59,90"},
