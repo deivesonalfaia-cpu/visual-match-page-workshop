@@ -17,6 +17,8 @@ export const config = {
   },
   PRECO_UNIDADE: 5990,
   PRECO_PAR: 8990,
+  PARCELA_PAR: 933,
+  PARCELA_UNIDADE: 616,
   LINK_CHECKOUT_UNIDADE: "https://pay.kaiross.com.br/nJKHd1lRla4D",
   LINK_CHECKOUT_PAR: "https://pay.kaiross.com.br/MZI8indvfG7i",
   PRECO_RISCADO_UNIDADE: "",
