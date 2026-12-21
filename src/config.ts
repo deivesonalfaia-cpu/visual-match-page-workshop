@@ -28,7 +28,7 @@ export const config = {
   AVALIACAO_NOTA: "",
   AVALIACAO_TOTAL: "",
   BONUS_ATIVO: false,
-  ID_PIXEL: "",
+  ID_PIXEL: "1164528089513763",
   VIDEOS_CLIENTES: [] as Array<{ title?: string; name: string; city: string; url: string; poster?: string }>,
   DEPOIMENTOS: [] as Array<{ quote: string; name: string; city: string; photo?: string }>,
   SELOS: [] as Array<{ name: string; url: string }>,

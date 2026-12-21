@@ -20,12 +20,13 @@ describe("métricas do pixel da Meta", () => {
 
   it("mede o produto com o preço aprovado de R$ 89,90", () => {
     expect(getViewContentParameters()).toEqual({
-      content_name: "Joelheira Esportiva de Compressão Ajustável MOVEX PRO",
+      content_name: "Joelheira de Compressão Ajustável MOVEX PRO",
       content_category: "Joelheiras esportivas",
       content_ids: [metaPixelContentId],
       content_type: "product",
       value: 89.9,
       currency: "BRL",
+      num_items: 2,
     });
   });
 
@@ -36,7 +37,7 @@ describe("métricas do pixel da Meta", () => {
       content_ids: [metaPixelContentId],
       value: 89.9,
       currency: "BRL",
-      num_items: 1,
+      num_items: 2,
     });
   });
 
