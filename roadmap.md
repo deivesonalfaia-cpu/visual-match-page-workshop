@@ -12,6 +12,13 @@
 
 ## Pixel da Meta
 - [x] Instalar o pixel da Meta (ID 1164528089513763) em todas as páginas.
+- [x] Guardar o token da API de Conversões fora do código e da página.
+- [x] Verificar bloqueio regional e Global Privacy Control sem envio à Meta; corrigir erro de carregamento do contador e executar os 18 testes.
+- [ ] Confirmar categorias e restrições do pixel — aguarda captura do Gerenciador de Eventos.
+- [ ] Configurar envio pelo servidor e evitar contagem duplicada — aguarda confirmação dos eventos permitidos.
+- [ ] Completar o evento PageView, ausente no componente atual — aguarda revisão das restrições antes de ampliar o envio à Meta.
+- [ ] Integrar compras pagas — aguarda opções/documentação de integração da Kaiross e confirmação autenticada de pagamento.
+- [ ] Verificar recebimento de eventos de teste na Meta — leitura com o token não confirmou acesso ao pixel; não houve envio de eventos pelo servidor.
 - [ ] Conferir a visita registrada no Gerenciador de Eventos da Meta — aguarda acesso do responsável.
 - [x] Disparar início de checkout no clique em comprar, sem contar o clique como compra.
 
