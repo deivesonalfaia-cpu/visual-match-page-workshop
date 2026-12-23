@@ -85,11 +85,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "MOVEX PRO" },
-      { name: "description", content: "Joelheiras esportivas de compressão ajustável MOVEX PRO." },
-      { property: "og:title", content: "MOVEX PRO" },
-      { property: "og:description", content: "Compressão ajustável e suporte para acompanhar suas atividades." },
+      { name: "description", content: "O par com 2 joelheiras MOVEX PRO por R$ 89,90. Frete grátis para todo o Brasil." },
+      { property: "og:title", content: "MOVEX PRO — Joelheira de Compressão Ajustável | R$ 89,90" },
+      { property: "og:description", content: "O par com 2 joelheiras MOVEX PRO por R$ 89,90. Frete grátis para todo o Brasil." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "theme-color", content: "#FF6A00" },
     ],
     links: [
       {
@@ -129,7 +130,7 @@ function RootComponent() {
     <QueryClientProvider client={queryClient}>
       <MetaPixel />
       <div className="offer-marquee" role="region" aria-label="Oferta especial">
-        <div className="offer-marquee__copy">CONDIÇÃO ESPECIAL POR TEMPO LIMITADO!</div>
+        <div className="offer-marquee__copy">COMPRE 1 E LEVE 2 • 2 JOELHEIRAS POR R$ 89,90 • FRETE GRÁTIS PARA TODO O BRASIL</div>
         <Countdown />
       </div>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
