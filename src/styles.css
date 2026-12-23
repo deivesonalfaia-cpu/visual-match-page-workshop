@@ -638,3 +638,5 @@ a:focus-visible,button:focus-visible { outline:3px solid #FF6A00 !important; out
   .one-offer-grid { grid-template-columns: minmax(0, 1fr) !important; }
   .pair-offer-card { max-width: 100%; }
 }
+
+.offer-marquee__copy { color: var(--movex-primary) !important; }
