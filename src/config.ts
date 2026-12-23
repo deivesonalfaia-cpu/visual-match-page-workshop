@@ -15,13 +15,9 @@ export const config = {
     PARCELAS: 12,
     freeShipping: true,
   },
-  PRECO_UNIDADE: 5990,
   PRECO_PAR: 8990,
   PARCELA_PAR: 933,
-  PARCELA_UNIDADE: 616,
-  LINK_CHECKOUT_UNIDADE: "https://pay.kaiross.com.br/nJKHd1lRla4D",
   LINK_CHECKOUT_PAR: "https://pay.kaiross.com.br/MZI8indvfG7i",
-  PRECO_RISCADO_UNIDADE: "",
   DATA_LIMITE_OFERTA: "23:59:59",
   PRAZO_ENTREGA: "[PREENCHER: ex. 5 a 10 dias úteis]",
   CNPJ: "[PREENCHER]",
@@ -45,17 +41,13 @@ export const config = {
     benefitsTitle: "Por que a MOVEX PRO?",
     dailyTitle: "Do trabalho à caminhada, ajuste ao seu ritmo",
     adjustmentTitle: "Ajuste a compressão ao seu conforto",
-    offersTitle: "Escolha a sua opção",
+    offersTitle: "Compre 1 e leve 2",
     bonusTitle: "Bônus grátis na compra",
     testimonialsTitle: "Quem usa, recomenda",
     guaranteeTitle: "Garantia de 7 dias",
     finalTitle: "Ajuste o suporte ao seu dia.",
   },
 } as const;
-
-export const PRECO_RISCADO_PAR = config.PRECO_UNIDADE * 2;
-export const ECONOMIA_PAR_PERCENTUAL = Math.round(((PRECO_RISCADO_PAR - config.PRECO_PAR) / PRECO_RISCADO_PAR) * 100);
-export const PRECO_POR_JOELHEIRA = config.PRECO_PAR / 2;
 
 export const formatBRL = (cents: number) =>
   new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" }).format(cents / 100);
