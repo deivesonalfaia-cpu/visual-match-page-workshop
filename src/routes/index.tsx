@@ -22,7 +22,7 @@ export const Route=createFileRoute("/")({
   {name:"description",content:"Joelheira MOVEX PRO de compressão ajustável. O par com 2 joelheiras custa R$ 89,90 e tem frete grátis para todo o Brasil."},
   {property:"og:title",content:"MOVEX PRO — Joelheira de Compressão Ajustável | a partir de R$ 59,90"},
   {property:"og:description",content:"O par com 2 joelheiras MOVEX PRO por R$ 89,90. Suporte ajustável e conforto para sua rotina."},
-  {property:"og:type",content:"website"},{name:"twitter:card",content:"summary_large_image"}
+  {property:"og:type",content:"website"},{name:"twitter:card",content:"summary_large_image"},{name:"theme-color",content:"#FF6A00"}
  ]}),component:Index
 });
 function Index(){
