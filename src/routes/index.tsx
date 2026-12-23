@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useEffect } from "react";
 import { ProductGallery } from "@/components/product-gallery";
 import { PurchaseButton } from "@/components/purchase-button";
+import { MobileStickyBuy } from "@/components/mobile-sticky-buy";
 import { ProductFaq } from "@/components/product-faq";
 import { ProductFooter } from "@/components/product-footer";
 import { BenefitCards } from "@/components/benefit-cards";
@@ -50,5 +51,5 @@ function Index(){
   <section className="content-section guarantee-section"><div className="page-width"><Guarantee/></div></section>
   <section className="content-section final-offer-section" aria-labelledby="final-title"><div className="page-width final-offer-grid"><div className="section-copy"><h2 id="final-title">{config.copy.finalTitle}</h2><p>Um par completo, com duas joelheiras de compressão ajustável para acompanhar suas atividades.</p><p className="final-price">{formatBRL(config.PRECO_PAR)} <small>o par (2 unidades)</small></p><PurchaseButton scrollToOffers/></div><figure className="editorial-image"><img src={pair.url} alt="Par MOVEX PRO com duas joelheiras preto e verde" width={1254} height={1254} loading="lazy"/></figure></div></section>
   <ProductFaq/>
- </main><ProductFooter/></>;
+ </main><ProductFooter/><MobileStickyBuy/>;
 }
